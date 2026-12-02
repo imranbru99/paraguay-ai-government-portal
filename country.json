@@ -1,0 +1,420 @@
+{
+  "name": "Paraguay",
+  "slug": "paraguay",
+  "iso2": "PY",
+  "accent": "#0038A8",
+  "capital": "Asunción",
+  "officialName": "Republic of Paraguay",
+  "tagline": "Asunción desks after President Pedro Alliana took office",
+  "population": "About 7 million",
+  "departmentsOnline": 6,
+  "languages": [
+    "Spanish",
+    "Guarani"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Records President Pedro Alliana in office since 6 November 2026",
+    "Uses the real Asunción ministries for health, education, economy and social development",
+    "Routes by department and district, from Asunción and Central to Alto Paraná and Itapúa"
+  ],
+  "priorityServices": [
+    "salud",
+    "educacion",
+    "economia",
+    "interior",
+    "agricultura",
+    "desarrollo-social"
+  ],
+  "nationalFocus": "Department and district counters under President Alliana's executive in Asunción.",
+  "geo": {
+    "levels": [
+      "Department",
+      "District",
+      "Neighbourhood"
+    ],
+    "regions": [
+      {
+        "name": "Capital",
+        "districts": [
+          {
+            "name": "Asunción",
+            "areas": [
+              "Centro",
+              "Villa Morra"
+            ]
+          },
+          {
+            "name": "Recoleta",
+            "areas": [
+              "Recoleta",
+              "Manorá"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Central",
+        "districts": [
+          {
+            "name": "San Lorenzo",
+            "areas": [
+              "San Lorenzo",
+              "Villa Universitaria"
+            ]
+          },
+          {
+            "name": "Luque",
+            "areas": [
+              "Luque",
+              "Mcal. López"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Alto Paraná",
+        "districts": [
+          {
+            "name": "Ciudad del Este",
+            "areas": [
+              "Centro",
+              "Área 1"
+            ]
+          },
+          {
+            "name": "Hernandarias",
+            "areas": [
+              "Hernandarias",
+              "Mbaracayú"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Itapúa",
+        "districts": [
+          {
+            "name": "Encarnación",
+            "areas": [
+              "Centro",
+              "Chacarita"
+            ]
+          },
+          {
+            "name": "Cambyretá",
+            "areas": [
+              "Cambyretá",
+              "Campichuelo"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The President is head of state and head of government and appoints the ministers of the executive.",
+  "executive": "President Pedro Alliana took office on 6 November 2026 after Santiago Peña was removed. The executive seat remains the Palacio de los López in Asunción. Checked 2 December 2026.",
+  "repoDescription": "Paraguay citizen desk for President Pedro Alliana's executive in Asunción, including Public Health and Social Welfare, Education and Sciences, and the Ministry of Economy and Finance.",
+  "sources": [
+    "https://www.presidencia.gov.py/",
+    "https://en.wikipedia.org/wiki/Pedro_Alliana"
+  ],
+  "ministries": [
+    {
+      "slug": "salud",
+      "name": "Ministerio de Salud Pública y Bienestar Social",
+      "icon": "HeartPulse",
+      "description": "The public-health and social-welfare ministry runs health regions, hospitals and the vaccination card used in those units.",
+      "services": [
+        {
+          "name": "Health-region file",
+          "description": "Open a file at the health region for your district."
+        },
+        {
+          "name": "Vaccination-card copy",
+          "description": "Ask the region for a copy of the vaccination card."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Ask the health post for a referral into a regional hospital."
+        }
+      ],
+      "commonIssues": [
+        "File still held in another department",
+        "Doses given in another department are missing",
+        "Referral has no post seal"
+      ],
+      "documentTips": [
+        "Bring the cédula and the previous card.",
+        "Tell the region the department and the approximate dates."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a health-region file",
+          "steps": [
+            {
+              "title": "Name the district",
+              "body": "Asunción and Ciudad del Este are different regions."
+            },
+            {
+              "title": "Bring the cédula",
+              "body": "A verbal list is not copied without identity."
+            },
+            {
+              "title": "Keep the sealed slip",
+              "body": "Do not travel on an unsigned note."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "educacion",
+      "name": "Ministerio de Educación y Ciencias",
+      "icon": "GraduationCap",
+      "description": "The education and sciences ministry runs public schools, teacher postings and the school records departments rely on.",
+      "services": [
+        {
+          "name": "Public-school seat",
+          "description": "Ask the departmental supervision for a seat in a public school."
+        },
+        {
+          "name": "School-certificate copy",
+          "description": "Request the certificate a graduate needs for work or further study."
+        },
+        {
+          "name": "Teacher-posting check",
+          "description": "Confirm a posting before a school accepts a teacher."
+        }
+      ],
+      "commonIssues": [
+        "School says the neighbourhood is outside its map",
+        "Certificate surname order differs from the cédula",
+        "Letter names a school that has closed"
+      ],
+      "documentTips": [
+        "The birth certificate and the parent's cédula are required.",
+        "Quote the school, the year and the student number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a public-school seat",
+          "steps": [
+            {
+              "title": "Start at the supervision",
+              "body": "A school cannot invent a seat the supervision has not confirmed."
+            },
+            {
+              "title": "Match the cédula",
+              "body": "The ministry will not rewrite a surname without the civil record."
+            },
+            {
+              "title": "Ask the supervision",
+              "body": "A photocopy without the seal is not a posting."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "economia",
+      "name": "Ministerio de Economía y Finanzas",
+      "icon": "Receipt",
+      "description": "The economy and finance ministry covers the treasury and the tax papers contractors and shops are asked to hold.",
+      "services": [
+        {
+          "name": "Taxpayer update",
+          "description": "Update a taxpayer registration when a shop changes district."
+        },
+        {
+          "name": "Tax clearance",
+          "description": "Request the clearance a public body asks for before it pays."
+        },
+        {
+          "name": "Receipt copy",
+          "description": "Ask for a copy of a receipt already paid."
+        }
+      ],
+      "commonIssues": [
+        "Registration still shows the old neighbourhood",
+        "Clearance older than the body's window",
+        "Copy requested without the month"
+      ],
+      "documentTips": [
+        "Bring the cédula and the municipal licence.",
+        "Quote the taxpayer number and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Update a taxpayer registration",
+          "steps": [
+            {
+              "title": "Change the district",
+              "body": "Invoices that use the old address are queried."
+            },
+            {
+              "title": "Quote the taxpayer number",
+              "body": "A shop name is not unique."
+            },
+            {
+              "title": "Give the month",
+              "body": "The treasury will not search a whole year on a first name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministerio del Interior",
+      "icon": "Shield",
+      "description": "The interior ministry covers the national police framework and the departmental government papers that are not the civil registry alone.",
+      "services": [
+        {
+          "name": "Police extract",
+          "description": "Request the extract a lost-document or employment file needs."
+        },
+        {
+          "name": "Background certificate",
+          "description": "Request a background certificate for a stated purpose."
+        },
+        {
+          "name": "Departmental recommendation",
+          "description": "Ask the departmental government for a recommendation another ministry requires."
+        }
+      ],
+      "commonIssues": [
+        "Extract missing the station and the date",
+        "Purpose does not match the employer letter",
+        "Recommendation rejected as too old"
+      ],
+      "documentTips": [
+        "Note both before you leave.",
+        "The letter must state the purpose."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a police extract",
+          "steps": [
+            {
+              "title": "Keep the report number",
+              "body": "Other ministries ask for that number."
+            },
+            {
+              "title": "Match the purpose",
+              "body": "A certificate for one use is not reused for another."
+            },
+            {
+              "title": "Name the receiving office",
+              "body": "A passport recommendation is worded differently from a land file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agricultura",
+      "name": "Ministerio de Agricultura y Ganadería",
+      "icon": "Wheat",
+      "description": "The agriculture and livestock ministry registers producers and animal movement in the departments.",
+      "services": [
+        {
+          "name": "Producer registration",
+          "description": "Register a farm with the departmental agriculture office."
+        },
+        {
+          "name": "Animal-movement paper",
+          "description": "Obtain the paper required to move livestock between districts."
+        },
+        {
+          "name": "Support-list check",
+          "description": "Ask whether a registered producer is on the current support list."
+        }
+      ],
+      "commonIssues": [
+        "Plot described only as near the route",
+        "Paper refused without a vaccination note",
+        "Name missing after a district move"
+      ],
+      "documentTips": [
+        "Name the district and the company or owner.",
+        "Bring the last SENACSA-style veterinary note the office asks for."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register a farm producer",
+          "steps": [
+            {
+              "title": "Name the district",
+              "body": "The office files by district."
+            },
+            {
+              "title": "Carry the note",
+              "body": "A checkpoint asks for the paper."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A new list is not opened under a different spelling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "desarrollo-social",
+      "name": "Ministerio de Desarrollo Social",
+      "icon": "HandHeart",
+      "description": "The social-development ministry handles social-programme files that are separate from the health ministry's clinical record.",
+      "services": [
+        {
+          "name": "Programme enrolment",
+          "description": "Apply for a social programme through the departmental office."
+        },
+        {
+          "name": "Payment complaint",
+          "description": "Report a missed programme payment."
+        },
+        {
+          "name": "Household update",
+          "description": "Update a file after a birth or a move."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the family cédulas",
+        "Complaint has no cédula",
+        "Update refused without the civil paper"
+      ],
+      "documentTips": [
+        "Every person you list needs a cédula or a birth certificate.",
+        "Quote the cédula and the last month you were paid."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Enrol in a social programme",
+          "steps": [
+            {
+              "title": "List the household",
+              "body": "The office will not guess who lives in the house."
+            },
+            {
+              "title": "Quote the month",
+              "body": "A general complaint with no month is closed."
+            },
+            {
+              "title": "Bring the civil paper",
+              "body": "The ministry will not change a household from a verbal claim."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
